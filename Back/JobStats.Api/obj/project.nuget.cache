@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "taeGfbb4SI4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Dary\\Desktop\\Proyectos programacion\\JobStats\\Back\\JobStats.Api\\JobStats.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Dary\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.6\\microsoft.aspnetcore.openapi.9.0.6.nupkg.sha512",
+    "C:\\Users\\Dary\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
